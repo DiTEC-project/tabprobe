@@ -1,7 +1,12 @@
 # TabProbe: Model-Agnostic Association Rule Learning with Tabular Foundation Models
 
-This repository contains the experimental source code for the paper
-**"Model-Agnostic Association Rule Learning with Tabular Foundation Models"**, TabProbe algorithm (Algorithm 2 in the
+[![TMLR](https://img.shields.io/badge/TMLR-2026-blue)](https://openreview.net/pdf?id=Y70lnNnA6T)
+
+Official implementation of
+[**Model-Agnostic Association Rule Learning with Tabular Foundation Models**](https://openreview.net/pdf?id=Y70lnNnA6T),
+published in *Transactions on Machine Learning Research (TMLR)*, 2026.
+
+This repository contains the experimental source code for the paper, the TabProbe algorithm (Algorithm 2 in the
 paper) and the baselines.
 
 In addition, it provides a reusable Python
@@ -16,7 +21,8 @@ The tabular foundation models supported both in the experiments and in the wrapp
 1. [Project Overview and Structure](#project-overview-and-structure)
 2. [Reproducing the Experiments](#reproducing-the-experiments)
 3. [Learn Rules on Your Own Data](#learn-rules-on-your-own-data)
-4. [References](#references)
+4. [Citation](#citation)
+5. [References](#references)
 
 ## Project Overview and Structure
 
@@ -346,6 +352,21 @@ TabProbe(
     n_bins=5,  # Number of bins for discretizing numerical features
     random_state=42  # Random seed for reproducibility
 )
+```
+
+## Citation
+
+If you use this code, please cite:
+
+```bibtex
+@article{karabulut2026modelagnostic,
+    title={Model-Agnostic Association Rule Learning with Tabular Foundation Models},
+    author={Erkan Karabulut and Daniel Daza and Paul Groth and Martijn C. Schut and Victoria Degeler},
+    journal={Transactions on Machine Learning Research},
+    issn={2835-8856},
+    year={2026},
+    url={https://openreview.net/pdf?id=Y70lnNnA6T},
+}
 ```
 
 ## References

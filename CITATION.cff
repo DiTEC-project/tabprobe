@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "TabProbe: Model-Agnostic Association Rule Learning with Tabular Foundation Models"
+type: software
+repository-code: "https://github.com/DiTEC-project/tabprobe"
+license: MIT
+authors:
+  - family-names: Karabulut
+    given-names: Erkan
+  - family-names: Daza
+    given-names: Daniel
+  - family-names: Groth
+    given-names: Paul
+  - family-names: Schut
+    given-names: Martijn C.
+  - family-names: Degeler
+    given-names: Victoria
+preferred-citation:
+  type: article
+  title: "Model-Agnostic Association Rule Learning with Tabular Foundation Models"
+  authors:
+    - family-names: Karabulut
+      given-names: Erkan
+    - family-names: Daza
+      given-names: Daniel
+    - family-names: Groth
+      given-names: Paul
+    - family-names: Schut
+      given-names: Martijn C.
+    - family-names: Degeler
+      given-names: Victoria
+  journal: "Transactions on Machine Learning Research"
+  issn: "2835-8856"
+  year: 2026
+  url: "https://openreview.net/pdf?id=Y70lnNnA6T"
